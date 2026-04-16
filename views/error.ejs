@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Closed | FIFA Express</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Outfit', sans-serif;
+            background: #0f172a;
+            color: #f8fafc;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .error-container {
+            max-width: 600px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.5);
+        }
+        h1 { font-size: 3rem; margin-bottom: 1rem; color: #38bdf8; }
+        p { font-size: 1.2rem; line-height: 1.6; opacity: 0.8; }
+        .icon { font-size: 4rem; margin-bottom: 2rem; }
+    </style>
+</head>
+<body>
+    <div class="error-container">
+        <div class="icon">🕒</div>
+        <h1>We Are Closed</h1>
+        <p><%= message %></p>
+        <p>Working hours: <strong>Monday to Friday, 09:00 - 17:00</strong></p>
+    </div>
+</body>
+</html>
